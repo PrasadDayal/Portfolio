@@ -63,14 +63,10 @@ export default function Contact() {
 
       setIsSubmitted(true);
     } catch (err) {
-      const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
-      if (isLocal) {
-        const mailtoBody = `Name: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`;
-        window.location.href = `mailto:prasaddayal71234@gmail.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(mailtoBody)}`;
-        setSubmitError('FormSubmit blocks localhost requests — opened your email app instead (it works directly once deployed live).');
-      } else {
-        setSubmitError(err?.message || 'Unable to send right now. Please email prasaddayal71234@gmail.com directly.');
-      }
+      const mailtoBody = `Name: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`;
+      const mailtoHref = `mailto:prasaddayal71234@gmail.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(mailtoBody)}`;
+      window.location.href = mailtoHref;
+      setSubmitError('Direct form request was blocked (browser/network or unactivated FormSubmit). Opening your Email App instead—or email prasaddayal71234@gmail.com.');
     } finally {
       setIsSubmitting(false);
     }
