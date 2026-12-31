@@ -111,7 +111,7 @@ export default function Hero({ onExploreClick }) {
               </div>
 
               <a
-                href="https://drive.google.com/file/d/1Tvcs6Wt0F725b_JtrnqNwcgRNjiTbCGm/view?usp=sharing"
+                href="https://drive.google.com/file/d/1FC5BBNZllMBplNrZTchdCRJ1RXAp4XAu/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group inline-flex items-center gap-1.5 text-sm font-medium text-[#E2E0F5] hover:text-[#A78BFA] transition-colors py-2"

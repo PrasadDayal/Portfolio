@@ -66,4 +66,4 @@ npm run build
 - **GitHub:** [github.com/PrasadDayal](https://github.com/PrasadDayal)
 - **LinkedIn:** [linkedin.com/in/prasaddayal](https://linkedin.com/in/prasaddayal)
 - **Email:** [prasaddayal71234@gmail.com](mailto:prasaddayal71234@gmail.com)
-- **Resume:** [View Resume](https://drive.google.com/file/d/1Tvcs6Wt0F725b_JtrnqNwcgRNjiTbCGm/view?usp=sharing)
+- **Resume:** [View Resume](https://drive.google.com/file/d/1FC5BBNZllMBplNrZTchdCRJ1RXAp4XAu/view?usp=sharing)
